@@ -1,1 +1,12 @@
-Hello everybody! This is my first coding project, a website store. I made this in two days with the help of blackbox.ai and deepseek, and this store is the most basic and least of a online store you can get. It has a shop, working cart, and a new arrivals page(Which isn't good) with home which is nothing worth thna a renamed cart.html 
+# Online Store
+
+This was my first coding project, from February 2025, back when I was just starting out. I built it in two days with help from blackbox.ai and DeepSeek.
+
+It is a very basic online store in plain HTML:
+
+- `home.html`: the home page
+- `cart.html`: a working cart
+- `new-arrivals.html`: a new arrivals page
+- `MyProfile.html`: a profile page
+
+I'm keeping it up to show where I started. For newer work, see my other repos.
